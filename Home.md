@@ -76,7 +76,7 @@
     
 ### backend ec2
     
-![image (7)](https://github.com/user-attachments/assets/d20cd977-c995-447f-8da8-90b3dd141b0b 
+![image (7)](https://github.com/user-attachments/assets/89b64cf5-46e2-416c-8ed4-40b28ad9b386)
    
 ### lb 대상 응답 시간
 
