@@ -1,6 +1,6 @@
 Welcome to the Github-Action-Test wiki!
 ### 리뷰
-
+<details>
 - 캠핑장 리뷰 조회 5분 간격
     - users 100
     
