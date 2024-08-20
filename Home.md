@@ -48,7 +48,7 @@
 ### lb 요청
     
 ![image (11)](https://github.com/user-attachments/assets/1636c3c3-3211-47ed-8c8b-5c370ff6e657)
-
+</details>
 
 <details>
 <summary>리뷰 수정 5분 간격</summary>
@@ -97,3 +97,4 @@
 ### lb 요청
     
 ![image (11)](https://github.com/user-attachments/assets/1636c3c3-3211-47ed-8c8b-5c370ff6e657)
+</details>
